@@ -1,5 +1,5 @@
                               
-#                                                           Welcome to the Swaraj Wiki
+                                                                  Welcome to the Swaraj Wiki
                                                      “Language Shouldn’t Be a Barrier to Governance”
 
 ---
