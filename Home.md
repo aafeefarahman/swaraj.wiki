@@ -1,5 +1,5 @@
-                                                               # Welcome to the SWARAJ WIKI!
-                                                          Language Shouldn’t Be a Barrier to Governance
+                                                          # Welcome to the SWARAJ WIKI!
+                                                   Language Shouldn’t Be a Barrier to Governance
 Abstract:
 Swaraj is an AI-powered Stream lit web application designed to make official government content more accessible to Indian citizens in their native languages. It bridges the language divide by translating formal English content from government portals into regional languages like Hindi, Urdu, and Telugu.
 
