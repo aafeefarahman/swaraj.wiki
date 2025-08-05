@@ -72,7 +72,7 @@ Coordinator + Frontend Developer + TTS/Translation
 2.Format: { "en": "Hello", "te": "హలో" }
 3.Store at least 3 hardcoded translation examples in data/corpus.csv
 4.Pick 2–3 government websites to use as sample inputs
----
+
 
 📑  ( Documentation & DevOps) 
 1.Update README.md with:
