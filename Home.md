@@ -62,11 +62,11 @@ Coordinator + Frontend Developer + TTS/Translation
 7.[ ] Review each member's setup individually
 
 ---
-🧠 Scraping Engineer
+🧠  Scraping Engineer
 1.Learn to scrape basic government web pages (use https://www.india.gov.in)
 2.Write script using requests + BeautifulSoup to extract only readable paragraph content
-3.Save sample scraped data to scraped_data/sample1.txt
----
+3.Save sample scraped data to scraped_data/sample1.txt---
+
 📖  (Corpus & Dataset Manager) 
 1.Create structure to store translation pairs
 2.Format: { "en": "Hello", "te": "హలో" }
