@@ -84,15 +84,15 @@ Coordinator + Frontend Developer + TTS/Translation
 [ ]Instructions to install
 VS Code, Python 3.11+, uv, and packages
 [ ] Make sure project folder follows:
-/swarajya
-├── app.py
-├── translator.py
-├── tts.py
-├── data/
-│   └── corpus.csv
-├── docs/
-│   └── setup.md
-└── README.md
+/swaraj
+-> app.py
+->translator.py
+-> tts.py
+->data/
+  => corpus.csv
+->docs/
+   => setup.md
+-> README.md
 
 📅 Day 3 Task board
 🧑‍💻 Sai Mohan / Uday – Web Scraping Engineer
@@ -108,7 +108,7 @@ Task:
 }
 
 ---
-📊 Bindu / Deepthi – Corpus & Dataset Manager
+📊Bindu / Deepthi – Corpus & Dataset Manager
 Task:
 1.Take the JSON files from scraping and manually verify quality.
 2.Add new columns for manual translations in Telugu & Hindi for at least 10 entries.
