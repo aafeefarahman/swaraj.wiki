@@ -108,7 +108,7 @@ Task:
 }
 
 ---
-📊Bindu / Deepthi – Corpus & Dataset Manager
+📊Bindu/Deepthi-Corpus & Dataset Manager
 Task:
 1.Take the JSON files from scraping and manually verify quality.
 2.Add new columns for manual translations in Telugu & Hindi for at least 10 entries.
