@@ -60,8 +60,8 @@ Coordinator + Frontend Developer + TTS/Translation
 5."Translate" button (initially non-functional)
 6.[ ] Add dummy TTS (Text-to-Speech) using pyttsx3 or placeholder audio
 7.[ ] Review each member's setup individually
----
 
+---
 🧠 Scraping Engineer
 1.Learn to scrape basic government web pages (use https://www.india.gov.in)
 2.Write script using requests + BeautifulSoup to extract only readable paragraph content
