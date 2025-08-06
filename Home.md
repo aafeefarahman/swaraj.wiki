@@ -1,6 +1,6 @@
                               
-                                                             # ** Welcome to the Swaraj Wiki**
-                                                  ### ** “Language Shouldn’t Be a Barrier to Governance”**
+                                                                  Welcome to the Swaraj Wiki
+                                             Bridging Bharat with Bharosa: Making Government Information Truly Accessible."
 
 ---
 
