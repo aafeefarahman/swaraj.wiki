@@ -122,3 +122,79 @@ json
  ✅ Created markdown file: `docs/data_flow.md`
  ✅ Tested local deployment on a secondary laptop (Streamlit + Python env)
 
+
+📅 Day 4:
+🧑‍💻 Sai Mohan / Uday – Web Scraping Engineer
+Task:
+Refactor the scraping script:
+Clean unwanted tags (ads, footers, headers).
+Extract only readable content (paragraphs, headings).
+Save final scraped results into JSON format:
+
+{
+  "url": "https://...",
+  "title": "Page Title",
+  "content": "Clean paragraph content here"
+}
+
+---
+📊 Bindu / Deepthi – Corpus & Dataset Manager
+Task:
+Take the JSON files from scraping and manually verify quality.
+Add new columns for manual translations in Telugu & Hindi for at least 10 entries.
+Create dataset_v1.csv in the /data folder:
+title | english | telugu | hindi
+
+---
+📝 Afeefa – Documentation & DevOps
+Task:
+Document the data pipeline:
+Where scraping outputs go.
+Where translations are stored.
+Add it to a new markdown file: docs/data_flow.md
+Also, explore and test how to deploy the current Streamlit app locally on another laptop.
+
+---
+
+🗓️ Day 5 Sprint:“Sync the Systems”
+🎯 Goal: Combine scraping + translation + TTS into a working pipeline on the Streamlit UI. Also finalize dataset v1 and docs.
+---
+👑 Shyam – Frontend, TTS & Translation Lead
+Tasks:
+1. 🎯 Connect UI Input → Scraper
+When user pastes a URL, call scrape_and_clean(url) and show the extracted text in a textbox.
+.🌐 Connect Extracted Text → Translator
+If translated text is generated, show "🔊 Listen" button to trigger speak() function.
+🧪 Test everything together (try 2-3 different URLs).
+Optional: Add loading spinner with st.spinner().
+---
+
+👨‍💻 Sai Mohan / Uday – Web Scraping Engineer
+Tasks:
+Finalize and optimize scrape_and_clean(url) function.
+Handle:
+Timeout errors
+Empty content handling
+Push it to GitLab with a test file (scraper_test.py).
+---
+
+📊 Bindu / Deepthi – Corpus & Dataset Manager
+Tasks:
+Create /data/corpus_v1.csv with 5 rows:
+URL | Original English | Telugu | Hindi
+Use online tools for accurate translation.
+Push dataset to GitLab under /data.
+
+---
+📝 Afefa – Docs & DevOps
+Tasks:
+pdate README.md with:
+[x] App purpose
+[x] Tech stack
+[x] Project flow diagram
+Create docs/day5.md with:
+Summary of what was done
+Challenges if any
+Begin writing deployment_guide.md (basic for now)
+---
+
