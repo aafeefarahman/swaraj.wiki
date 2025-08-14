@@ -1,6 +1,6 @@
                               
-                                                                  Welcome to the Swaraj Wiki
-                                             Bridging Bharat with Bharosa: Making Government Information Truly Accessible."
+                                                    Welcome to the Swaraj Wiki
+                         Bridging Bharat with Bharosa: Making Government Information Truly Accessible."
 
 Abstract
 "Swaraj" is an AI-powered "Stream lit" web application crafted to break the language barrier between Indian citizens and official government information.
