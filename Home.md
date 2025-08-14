@@ -96,7 +96,7 @@ Sprint 1 Summary
 Sprint 1 wasn’t just a technical win — it was proof of our *team culture*. We planned together, built together, adapted together. We kept the vision in sight: an India where no citizen is left out of governance because of a language gap. And now, with a working foundation, the next sprint could aim even higher.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Sprint 2-  MVP Development & Deployment Pipeline
+🚀Sprint 2-  MVP Development & Deployment Pipeline
 Sprint 2 was all about **bringing Swaraj to life**. The first sprint laid the foundation; this one focused on **turning structure into functionality**. Every task, from scraping government websites to translating and saving text, was designed to make our AI-powered portal translator **ready for real users**.
 
 ---
@@ -152,17 +152,14 @@ Focus shifted to **making the scraped content understandable and audible**.
 ---
 ### Day 4 — Deployment & Database Integration
 The team worked on **storing translations and preparing for cloud deployment**.
-* **Database Setup — Shyam Cheni & Afeefa:**
+* **Database Setup**
   * Integrated **SQLite/Firebase** to save translations.
   * Enabled **auto-save** of scraped text both locally and in the database.
   * Created scripts to **export DB records to `.txt` corpus files** for future use.
-
-* **Frontend — Shyam Cheni:**
-
+* **Frontend**
   * Polished the **UI components**, ensuring clarity and accessibility.
   * Added minor **loading indicators** for long texts.
-
-* **Docs — Afeefa:**
+* **Docs**
   * Drafted `deployment.md` describing **local and cloud deployment plans**.
   * Added instructions for **Streamlit Cloud hosting**.
 > By Day 4, Swaraj’s MVP was **functional, stored, and ready for cloud deployment**, bridging the gap from development to a testable product.
