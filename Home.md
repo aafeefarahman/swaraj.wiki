@@ -24,17 +24,17 @@ It achieves this by:
 🗣️ Text-to-Speech (TTS) – Reads out translations aloud, enabling accessibility for those with limited reading ability.
 💾 Corpus Creation– Builds a rich regional language dataset for future AI model fine-tuning and linguistic research.
 ⚡ Rapid Testing & Deployment*– Developed in Streamlit for quick prototyping, easy UI updates, and seamless deployment.
-
+---
 👥 Team Roles
 1. Sai Mohan & Uday – *Web Scraping Engineers*
 2. Shyam Cheni – *Frontend Developer, TTS/STT Integration, Coordinator*
 3. Bindu & Deepthi– *Corpus & Dataset Managers*
 4. Afeefa – *Documentation & DevOps Engineer*
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 🚀 Sprint 1 — Foundation & Pipeline Setup
 The first sprint was about **more than writing code** — it was about setting the tone for how the Swarajya team works, communicates, and dreams together.
 Every commit, every meeting, and every test was a step toward our vision: **making government information truly accessible, no matter the language barrier**.
-
+---
 Day 1 — Setting the Stage
 The project began with both excitement and clarity. We weren’t starting with just an idea — we were starting with a *plan*.
 * **Frontend:** Finalized the basic Streamlit UI skeleton — text boxes, dropdown menus, and buttons that would one day connect to our data pipeline.
@@ -45,7 +45,7 @@ The project began with both excitement and clarity. We weren’t starting with j
 * **Documentation:** Wrote the first `README.md` — not just a technical file, but a **welcome mat** for contributors, explaining the vision, team roles, and tech stack.
 
 By the end of the day, Swaraj had a skeleton — not flashy, but strong enough to grow muscles in the weeks ahead.
-
+---
 Day 2 — Turning Pieces into a System
 If Day 1 was about *parts*, Day 2 was about *connections*.
 * **Frontend:** Added input fields for URL and language selection, plus a “Translate” button (still a placeholder for now).
@@ -53,11 +53,10 @@ If Day 1 was about *parts*, Day 2 was about *connections*.
 * **Dataset Management:** Stored sample translation pairs in `data/corpus.csv` and identified 2–3 government websites as test cases.
 * **Docs & DevOps:** Updated `README.md` with vision, roles, and a clean tech stack table. Created `docs/setup.md` so newcomers could get up and running without friction.
 * **Meetings:** The day closed with a sprint sync on Google Meet — cameras on, voices aligned, and blockers resolved.
-
 The project was starting to look less like scattered notes and more like a **single, breathing app**.
-
 ---
-## **Day 3 — Refining and Structuring Data**
+
+ **Day 3 — Refining and Structuring Data**
 By now, we had working code — but working code isn’t enough unless it’s *clean and predictable*.
 Scraping Engineers:** Refactored the scraping logic to remove ads, footers, and non-essential text, outputting neat JSON objects:
  ```json
@@ -72,7 +71,7 @@ Scraping Engineers:** Refactored the scraping logic to remove ads, footers, and 
 That evening, a new role emerged: **Afeefa** stepped up to host the meeting when the project lead was unwell — proving that leadership is a *team trait*, not a title.
 ---
 
-## **Day 4 — Tightening the Links**
+**Day 4 — Tightening the Links**
 We shifted from building parts to **stitching them into a smooth workflow**.
 * **Integration Prep:** Ensured that scraped text could flow directly into the translation module without manual copy-paste.
 * **Frontend Polish:** Tested the Streamlit UI with mock data to confirm elements displayed correctly.
@@ -133,7 +132,6 @@ The team started connecting **real data** to the UI, moving beyond placeholders.
 > By the end of Day 2, the first functional loop was complete: **URL → Scraper → Display**, giving the team tangible results to build on.
 
 ---
-
 ** Day 3 — Translation & TTS Integration**
 Focus shifted to **making the scraped content understandable and audible**.
 * **Translation & TTS — Shyam Cheni:**
