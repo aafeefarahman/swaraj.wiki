@@ -88,10 +88,9 @@ This was the day the puzzle pieces clicked together.
 * **Scraping:** Finalized and tested scraping functions on multiple URLs, pushing tested code to the repo.
 * **Dataset:** Created `corpus_v1.csv` with real translations in both Telugu and Hindi.
 * **Documentation:** Updated the `README.md` with purpose, stack, and a project flow diagram. Logged the day’s progress in `docs/day5.md` and began drafting the deployment guide.
-By night’s end, **Sprint 1 delivered**: _a working end-to-end pipeline that could scrape, translate, and speak government content — the first true taste of Swarajya in action_.
+By night’s end, **Sprint 1 delivered**: _a working end-to-end pipeline that could scrape, translate, and speak government content — the first true taste of Swaraj in action_.
 
 ---
-Sprint 1 Summary
 Sprint 1 wasn’t just a technical win — it was proof of our *team culture*. We planned together, built together, adapted together. We kept the vision in sight: an India where no citizen is left out of governance because of a language gap. And now, with a working foundation, the next sprint could aim even higher.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -99,7 +98,7 @@ Sprint 1 wasn’t just a technical win — it was proof of our *team culture*. W
 Sprint 2 was all about **bringing Swaraj to life**. The first sprint laid the foundation; this one focused on **turning structure into functionality**. Every task, from scraping government websites to translating and saving text, was designed to make our AI-powered portal translator **ready for real users**.
 
 ---
-**## **Day 1 — Building the Framework****
+ **Day 1 — Building the Framework****
 We kicked off Sprint 2 with **excitement and precision**, setting the foundation for what would become the MVP.
 * **Frontend — Shyam Cheni:**
   * Set up the **Streamlit UI skeleton**: URL input box, language selection dropdowns, Translate & Listen buttons.
@@ -116,7 +115,7 @@ We kicked off Sprint 2 with **excitement and precision**, setting the foundation
 
 ---
 
-**### Day 2 — Web Scraping & Initial Connection**
+**Day 2 — Web Scraping & Initial Connection**
 The team started connecting **real data** to the UI, moving beyond placeholders.
 * **Web Scraping — Sai Mohan & Uday:**
   * Developed a **basic web scraper** to extract `<p>` text from government portals.
@@ -135,7 +134,7 @@ The team started connecting **real data** to the UI, moving beyond placeholders.
 
 ---
 
-**### Day 3 — Translation & TTS Integration**
+** Day 3 — Translation & TTS Integration**
 Focus shifted to **making the scraped content understandable and audible**.
 * **Translation & TTS — Shyam Cheni:**
   * Integrated **translation API** to convert English text into Hindi, Telugu, and Urdu.
@@ -149,7 +148,7 @@ Focus shifted to **making the scraped content understandable and audible**.
 > By Day 3, Swaraj could not only scrape text but also **translate and vocalize it**, taking a big step toward the MVP.
 
 ---
-**### Day 4 — Deployment & Database Integration**
+** Day 4 — Deployment & Database Integration**
 The team worked on **storing translations and preparing for cloud deployment**.
 * **Database Setup**
   * Integrated **SQLite/Firebase** to save translations.
@@ -164,7 +163,7 @@ The team worked on **storing translations and preparing for cloud deployment**.
 > By Day 4, Swaraj’s MVP was **functional, stored, and ready for cloud deployment**, bridging the gap from development to a testable product.
 
 ---
-**### Day 5 — Syncing the System & Launch Prep**
+** Day 5 — Syncing the System & Launch Prep**
 The final sprint day focused on **end-to-end integration and final documentation**.
 * **Full Pipeline Testing — All Members:**
   * Tested the complete flow: **URL → Scraper → Translator → TTS → Display → DB storage**.
