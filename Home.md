@@ -1,6 +1,6 @@
-                                                              # **Welcome to the Swaraj Wiki**
+                                                     # **Welcome to the Swaraj Wiki**
 
-                                       **Bridging Bharat with Bharosa: Making Government Information Truly Accessible**
+                               **Bridging Bharat with Bharosa: Making Government Information Truly Accessible**
 
 ---
 
@@ -72,7 +72,7 @@ We began not with random coding, but with **clarity of structure**.
 * **Scraping:** Built `scraper.py`, capable of pulling usable text while gracefully handling broken links.
 * **Documentation:** Drafted the **README.md** — not a boring file, but a “welcome mat” for anyone who’d join later.
 
-** By Day 1, Swaraj had a skeleton — quiet, but powerful. Like a blueprint of a house, it hinted at the future home we were building for citizens.
+By Day 1, Swaraj had a skeleton — quiet, but powerful. Like a blueprint of a house, it hinted at the future home we were building for citizens.
 
 ---
 
@@ -86,7 +86,7 @@ If Day 1 was about parts, Day 2 was about **connections**.
 * Documentation grew with a clear setup guide.
 * A team sync aligned energy and resolved blockers.
 
-** The app started breathing. Instead of isolated functions, we saw the **first signs of a unified system**.
+ The app started breathing. Instead of isolated functions, we saw the **first signs of a unified system**.
 
 ---
 
@@ -99,7 +99,7 @@ Working code is never enough; it must be **clean and meaningful**.
 * Docs captured the data pipeline clearly in `data_flow.md`.
 * Leadership emerged naturally — when the project lead was unwell, **Afeefa stepped in**, showing that *ownership belongs to the team, not an individual*.
 
-** The system became predictable, and the team showed **resilience and shared leadership**.
+The system became predictable, and the team showed **resilience and shared leadership**.
 
 ---
 
@@ -112,7 +112,7 @@ Integration took priority:
 * Added error handling and timeout stability to scraping.
 * Daily syncs kept the rhythm steady.
 
-** What was once a set of “parts” was now becoming a **pipeline waiting to be switched on**.
+ What was once a set of “parts” was now becoming a **pipeline waiting to be switched on**.
 
 ---
 
@@ -128,7 +128,7 @@ Finally, the puzzle clicked.
 
 By the night’s end, **Sprint 1 delivered an end-to-end working pipeline**.
 
-** This was the **first heartbeat of Swaraj**. Citizens could finally paste a link, translate it, and even listen to it.
+This was the **first heartbeat of Swaraj**. Citizens could finally paste a link, translate it, and even listen to it.
 
 ---
 
@@ -144,7 +144,7 @@ If Sprint 1 was about **foundation**, Sprint 2 was about **functionality and rea
 * Seed corpus folder structured into raw/cleaned datasets.
 * Docs expanded with contribution guidelines & architecture draft.
 
-**Meaning:** We now had a **user-focused foundation**, not just a developer-focused skeleton.
+ We now had a **user-focused foundation**, not just a developer-focused skeleton.
 
 ---
 
@@ -155,7 +155,7 @@ If Sprint 1 was about **foundation**, Sprint 2 was about **functionality and rea
 * Corpus began linking to real websites.
 * Docs captured scraper workflow with JSON outputs.
 
-**Meaning:** The loop closed — citizens could enter a URL and see results. **Swaraj began speaking in action, not theory.**
+ The loop closed — citizens could enter a URL and see results. **Swaraj began speaking in action, not theory.**
 
 ---
 
@@ -166,7 +166,7 @@ If Sprint 1 was about **foundation**, Sprint 2 was about **functionality and rea
 * Corpus enriched with more entries.
 * Docs captured the translation flow.
 
- **Meaning:** This was a turning point — information was no longer text-only. It had **voice and reach**, opening doors to illiterate and visually impaired citizens.
+This was a turning point — information was no longer text-only. It had **voice and reach**, opening doors to illiterate and visually impaired citizens.
 
 ---
 
@@ -177,7 +177,7 @@ If Sprint 1 was about **foundation**, Sprint 2 was about **functionality and rea
 * UI polished with loading indicators.
 * Deployment guide drafted for local & cloud hosting.
 
- **Meaning:** Swaraj gained **memory and stability**. It was no longer a one-time translator, but a system that could **learn and persist**.
+ Swaraj gained **memory and stability**. It was no longer a one-time translator, but a system that could **learn and persist**.
 
 ---
 
@@ -189,7 +189,7 @@ If Sprint 1 was about **foundation**, Sprint 2 was about **functionality and rea
 * Hosted live on **Streamlit Cloud**.
 * Launch posts prepared for public release.
 
-** Swaraj became **real**. Not an experiment, not just a prototype — but an MVP ready to be used, tested, and scaled.
+ Swaraj became **real**. Not an experiment, not just a prototype — but an MVP ready to be used, tested, and scaled.
 
 ---
 
