@@ -1,178 +1,207 @@
-                              
-                                                    Welcome to the Swaraj Wiki
-                         Bridging Bharat with Bharosa: Making Government Information Truly Accessible."
+                                                              # **Welcome to the Swaraj Wiki**
 
-Abstract
-"Swaraj" is an AI-powered "Stream lit" web application crafted to break the language barrier between Indian citizens and official government information.
-By translating formal English text from government portals into regional languages like **Hindi, Urdu, and Telugu**, Swaraj ensures that every citizen can access and understand critical public information—no matter their linguistic background.
-
----
-🎯 Purpose
-Government portals hold vast amounts of valuable information—schemes, policies, and public notices—but for millions of Indians, the challenge lies in **language accessibility**.
-Swaraj was built with one clear mission: **to make governance truly inclusive.**
-
-It achieves this by:
-🌐 Translating English government content into native Indian languages.
-📖 Simplifying complex official text so it’s understandable to the general public.
-🤝 Promoting digital inclusivity and empowering citizens across all linguistic and educational backgrounds.
+                                       **Bridging Bharat with Bharosa: Making Government Information Truly Accessible**
 
 ---
 
-✨ Key Features
-🗂️ Scraping Engine – Gathers structured data directly from official Indian government websites.
-🌐 Translation Module – Accurately converts scraped English text into **Hindi**, **Urdu**, and **Telugu**.
-🗣️ Text-to-Speech (TTS) – Reads out translations aloud, enabling accessibility for those with limited reading ability.
-💾 Corpus Creation– Builds a rich regional language dataset for future AI model fine-tuning and linguistic research.
-⚡ Rapid Testing & Deployment*– Developed in Streamlit for quick prototyping, easy UI updates, and seamless deployment.
----
-👥 Team Roles
-1. Sai Mohan & Uday – *Web Scraping Engineers*
-2. Shyam Cheni – *Frontend Developer, TTS/STT Integration, Coordinator*
-3. Bindu & Deepthi– *Corpus & Dataset Managers*
-4. Afeefa – *Documentation & DevOps Engineer*
----------------------------------------------------------------------------------------------------------------------------------------------------------
-🚀 Sprint 1 — Foundation & Pipeline Setup
-The first sprint was about **more than writing code** — it was about setting the tone for how the Swarajya team works, communicates, and dreams together.
-Every commit, every meeting, and every test was a step toward our vision: **making government information truly accessible, no matter the language barrier**.
----
-Day 1 — Setting the Stage
-The project began with both excitement and clarity. We weren’t starting with just an idea — we were starting with a *plan*.
-* **Frontend:** Finalized the basic Streamlit UI skeleton — text boxes, dropdown menus, and buttons that would one day connect to our data pipeline.
-* **Structure:** Created the folder layout so everyone knew *where* things lived (`/data`, `/docs`, `/app.py`, etc.).
-* **Translation & Speech Tech:** Began exploring **TTS** and **STT** APIs, thinking ahead to how users might *listen* to translations as easily as they read them.
-* **Data Management:** Designed the CSV schema for storing translation pairs (`src_lang`, `tgt_lang`, `source_text`, `translated_text`).
-* **Scraping:** Built the first `scraper.py` that could fetch clean paragraph text from government portals and handle broken URLs gracefully.
-* **Documentation:** Wrote the first `README.md` — not just a technical file, but a **welcome mat** for contributors, explaining the vision, team roles, and tech stack.
+## **Abstract**
 
-By the end of the day, Swaraj had a skeleton — not flashy, but strong enough to grow muscles in the weeks ahead.
----
-Day 2 — Turning Pieces into a System
-If Day 1 was about *parts*, Day 2 was about *connections*.
-* **Frontend:** Added input fields for URL and language selection, plus a “Translate” button (still a placeholder for now).
-* **Scraping:** Learned to pull clean content from `india.gov.in` and store it in plain text files for reference.
-* **Dataset Management:** Stored sample translation pairs in `data/corpus.csv` and identified 2–3 government websites as test cases.
-* **Docs & DevOps:** Updated `README.md` with vision, roles, and a clean tech stack table. Created `docs/setup.md` so newcomers could get up and running without friction.
-* **Meetings:** The day closed with a sprint sync on Google Meet — cameras on, voices aligned, and blockers resolved.
-The project was starting to look less like scattered notes and more like a **single, breathing app**.
----
+India is home to more than 1.4 billion people and **22 officially recognized languages** (with hundreds of dialects). Yet, a large portion of official information — policies, schemes, notices — is published in **formal English**. For millions of citizens, this creates a silent but significant barrier: **they cannot fully engage with governance simply because of language.**
 
- **Day 3 — Refining and Structuring Data**
-By now, we had working code — but working code isn’t enough unless it’s *clean and predictable*.
-Scraping Engineers:** Refactored the scraping logic to remove ads, footers, and non-essential text, outputting neat JSON objects:
- ```json
-  {
-    "url": "...",
-    "title": "Page Title",
-    "content": "Clean paragraph content here"
-  }
-  ```
-* **Dataset Managers:** Verified scraped outputs manually, added Telugu and Hindi translations for at least 10 entries, and created `dataset_v1.csv` with `title | english | telugu | hindi` columns.
-* **Docs & DevOps:** Documented the entire data pipeline in `docs/data_flow.md` — from URL input to scraping, processing, translation, and display.
-That evening, a new role emerged: **Afeefa** stepped up to host the meeting when the project lead was unwell — proving that leadership is a *team trait*, not a title.
----
+**Swaraj** was created to solve this. It is an AI-powered **Streamlit web application** that makes governance **inclusive and human-centric**. By translating official English text into **Hindi, Urdu, and Telugu**, Swaraj ensures that every citizen — regardless of literacy level or linguistic background — has the right to understand and act upon government information.
 
-**Day 4 — Tightening the Links**
-We shifted from building parts to **stitching them into a smooth workflow**.
-* **Integration Prep:** Ensured that scraped text could flow directly into the translation module without manual copy-paste.
-* **Frontend Polish:** Tested the Streamlit UI with mock data to confirm elements displayed correctly.
-* **Scraping Stability:** Added timeout handling and empty-content detection so the pipeline wouldn’t break on bad pages.
-* **Continuous Feedback:** Daily sprint meetings at 7:30 pm kept progress steady and blockers small.
-The system was no longer a set of experiments — it was a **pipeline waiting to be activated**.
-
----
-## **Day 5 — Syncing the Systems**
-This was the day the puzzle pieces clicked together.
-* **Frontend:** Connected the “Translate” button to `scrape_and_clean(url)` so users could paste a government link and instantly see extracted text.
-* **Translation & TTS:** Linked the translation module to the frontend and added a “🔊 Listen” button that triggered text-to-speech.
-* **Scraping:** Finalized and tested scraping functions on multiple URLs, pushing tested code to the repo.
-* **Dataset:** Created `corpus_v1.csv` with real translations in both Telugu and Hindi.
-* **Documentation:** Updated the `README.md` with purpose, stack, and a project flow diagram. Logged the day’s progress in `docs/day5.md` and began drafting the deployment guide.
-By night’s end, **Sprint 1 delivered**: _a working end-to-end pipeline that could scrape, translate, and speak government content — the first true taste of Swaraj in action_.
-
----
-Sprint 1 wasn’t just a technical win — it was proof of our *team culture*. We planned together, built together, adapted together. We kept the vision in sight: an India where no citizen is left out of governance because of a language gap. And now, with a working foundation, the next sprint could aim even higher.
----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-🚀Sprint 2-  MVP Development & Deployment Pipeline
-Sprint 2 was all about **bringing Swaraj to life**. The first sprint laid the foundation; this one focused on **turning structure into functionality**. Every task, from scraping government websites to translating and saving text, was designed to make our AI-powered portal translator **ready for real users**.
-
----
- **Day 1 — Building the Framework****
-We kicked off Sprint 2 with **excitement and precision**, setting the foundation for what would become the MVP.
-* **Frontend — Shyam Cheni:**
-  * Set up the **Streamlit UI skeleton**: URL input box, language selection dropdowns, Translate & Listen buttons.
-  * Ensured a **clean, intuitive layout** to prioritize user experience.
-  * Added **placeholder functions** for scraper, translator, and TTS to integrate later.
-* **Corpus & Dataset — Bindu & Deepthi:**
-  * Created the `corpus/` folder with `raw/` and `cleaned/` subfolders.
-  * Added **2 sample cleaned text files** for testing translation and corpus handling.
-* **Docs & DevOps — Afeefa:**
-  * Drafted **README contribution guidelines** to streamline team work.
-  * Documented **folder structure, dependencies, and setup instructions**.
-  * Began writing `docs/architecture.md` with an overview of the system design.
-> By the end of Day 1, Swaraj had a skeleton UI and a seed corpus — a solid foundation for integration.
+In essence, Swaraj is not just a project. It is a step toward **digital democracy**, where **technology bridges governance with people**.
 
 ---
 
-**Day 2 — Web Scraping & Initial Connection**
-The team started connecting **real data** to the UI, moving beyond placeholders.
-* **Web Scraping — Sai Mohan & Uday:**
-  * Developed a **basic web scraper** to extract `<p>` text from government portals.
-  * Filtered out **headers, footers, and ads** to retain only meaningful content.
-  * Implemented **error handling** for invalid URLs and timeouts.
-  * Tested the scraper on **multiple gov.in pages** to ensure reliability.
-* **Frontend — Shyam Cheni:**
-  * Connected **URL input to the Streamlit textbox** to display scraped content.
-* **Corpus & Dataset —  Deepthi:**
-  * Stored **sample translation pairs** in `data/corpus.csv`.
-  * Chose **2–3 government websites** for initial corpus testing.
+## 🎯 **Purpose**
 
-* **Docs & DevOps — Afeefa:**
-  * Updated `docs/architecture.md` with the scraper workflow and JSON output structure.
-> By the end of Day 2, the first functional loop was complete: **URL → Scraper → Display**, giving the team tangible results to build on.
+Government portals are treasure chests of valuable information: welfare schemes, educational opportunities, health programs, subsidy announcements, and civic policies. Yet, for millions of Indians, the language barrier means these treasures remain locked.
 
----
-** Day 3 — Translation & TTS Integration**
-Focus shifted to **making the scraped content understandable and audible**.
-* **Translation & TTS — Shyam Cheni:**
-  * Integrated **translation API** to convert English text into Hindi, Telugu, and Urdu.
-  * Connected **Text-to-Speech (TTS)** functionality, allowing users to listen to translations.
-  * Tested the flow with sample corpus files to ensure smooth operation.
-* **Corpus & Dataset — Bindu & Deepthi:**
-  * Translated **additional 2–3 samples** to expand the corpus for testing.
-* **Docs & DevOps — Afeefa:**
-  * Documented the **translation pipeline**, noting how the scraper output moves into the translator and TTS modules.
-  * Updated the wiki with **day-wise progress notes** for transparency and reproducibility.
-> By Day 3, Swaraj could not only scrape text but also **translate and vocalize it**, taking a big step toward the MVP.
+Swaraj was born out of one clear mission:
+👉 **To make governance truly accessible, transparent, and participatory.**
+
+It does this by:
+
+* 🌐 Translating English content from official portals into **regional languages** people use daily.
+* 📖 Simplifying complex bureaucratic phrases into **clear, understandable sentences**.
+* 🗣️ Giving **voice to information** through text-to-speech, so that even citizens who cannot read fluently can still listen, learn, and benefit.
+* 🤝 Promoting **digital inclusivity**, ensuring that governance is not just for the educated elite but for every villager, farmer, worker, and student.
+
+At its heart, Swaraj is a **citizen-first platform** — because true democracy is not only about voting, but also about **understanding and engaging** with governance.
 
 ---
-** Day 4 — Deployment & Database Integration**
-The team worked on **storing translations and preparing for cloud deployment**.
-* **Database Setup**
-  * Integrated **SQLite/Firebase** to save translations.
-  * Enabled **auto-save** of scraped text both locally and in the database.
-  * Created scripts to **export DB records to `.txt` corpus files** for future use.
-* **Frontend**
-  * Polished the **UI components**, ensuring clarity and accessibility.
-  * Added minor **loading indicators** for long texts.
-* **Docs**
-  * Drafted `deployment.md` describing **local and cloud deployment plans**.
-  * Added instructions for **Streamlit Cloud hosting**.
-> By Day 4, Swaraj’s MVP was **functional, stored, and ready for cloud deployment**, bridging the gap from development to a testable product.
+
+## ✨ **Key Features**
+
+* 🗂️ **Scraping Engine** – Efficiently extracts clean, structured content from Indian government portals while filtering out unnecessary noise like ads or broken links.
+* 🌐 **Translation Module** – Accurately converts English into **Hindi, Urdu, and Telugu**, ensuring linguistic inclusivity across diverse regions.
+* 🗣️ **Text-to-Speech (TTS)** – Reads out translations, making content accessible to semi-literate or visually impaired users.
+* 💾 **Corpus Creation** – Gradually builds a multilingual dataset to help train better **AI/ML models for Indian languages**.
+* ⚡ **Rapid Testing & Deployment** – Built on Streamlit, enabling rapid prototyping, minimal friction in UI updates, and smooth deployment to the cloud.
+
+Together, these features turn Swaraj into more than an app: it is a **living digital bridge** between the state and its citizens.
 
 ---
-** Day 5 — Syncing the System & Launch Prep**
-The final sprint day focused on **end-to-end integration and final documentation**.
-* **Full Pipeline Testing — All Members:**
-  * Tested the complete flow: **URL → Scraper → Translator → TTS → Display → DB storage**.
-  * Fixed issues with **chunking long texts** and invalid URLs.
-  * Verified the corpus extraction with multiple government portals.
-* **Documentation — Afeefa:**
-  * Updated **README.md** with app purpose, tech stack, and project flow diagram.
-  * Completed `docs/day5.md` summarizing achievements, challenges, and next steps.
-* **Launch Preparation — Shyam & Team:**
-  * Hosted **MVP on Streamlit Cloud**.
-  * Prepared **marketing and launch posts** to introduce Swaraj to potential users.
-> _By the end of Sprint 2, Swaraj had transformed from a skeleton framework to a **working MVP**, ready to empower citizens across India with accessible government information._
 
+## 👥 **Team Roles**
+
+1. **Sai Mohan & Uday** – *Web Scraping Engineers* (responsible for extracting and cleaning structured data).
+2. **Shyam Cheni** – *Frontend Developer, TTS/STT Integration, Coordinator* (built the interface, voice integration, and ensured team sync).
+3. **Bindu & Deepthi** – *Corpus & Dataset Managers* (curating multilingual datasets to improve accuracy and inclusivity).
+4. **Afeefa** – *Documentation & DevOps Engineer* (ensured process clarity, deployment readiness, and project storytelling).
+
+The diversity of roles reflects our guiding principle: **collaboration is the backbone of impact.**
+
+---
+
+# 🚀 **Sprint 1 — Foundation & Pipeline Setup**
+
+Sprint 1 wasn’t just about writing lines of code. It was about laying down the **vision, culture, and backbone** of the project. We wanted Swaraj to feel less like a set of scripts and more like a **movement in motion**.
+
+---
+
+### **Day 1 — Setting the Stage**
+
+We began not with random coding, but with **clarity of structure**.
+
+* **Frontend:** Built the initial Streamlit UI skeleton — basic but intentional. Each dropdown, button, and textbox was a placeholder for future possibilities.
+* **Project Structure:** Set up clean folder architecture (`/data`, `/docs`, `/app.py`) to avoid chaos later.
+* **Tech Exploration:** Researched **TTS/STT APIs**, planting seeds for future accessibility features.
+* **Data Handling:** Designed a CSV schema for translations (`src_lang`, `tgt_lang`, `source_text`, `translated_text`).
+* **Scraping:** Built `scraper.py`, capable of pulling usable text while gracefully handling broken links.
+* **Documentation:** Drafted the **README.md** — not a boring file, but a “welcome mat” for anyone who’d join later.
+
+** By Day 1, Swaraj had a skeleton — quiet, but powerful. Like a blueprint of a house, it hinted at the future home we were building for citizens.
+
+---
+
+### **Day 2 — Turning Pieces into a System**
+
+If Day 1 was about parts, Day 2 was about **connections**.
+
+* Frontend gained URL input and a placeholder Translate button.
+* Scraping pulled clean content from `india.gov.in`.
+* A test corpus (`data/corpus.csv`) was seeded.
+* Documentation grew with a clear setup guide.
+* A team sync aligned energy and resolved blockers.
+
+** The app started breathing. Instead of isolated functions, we saw the **first signs of a unified system**.
+
+---
+
+### **Day 3 — Refining and Structuring Data**
+
+Working code is never enough; it must be **clean and meaningful**.
+
+* Scraping was refactored to strip noise and output structured JSON.
+* Dataset managers manually verified entries and added Hindi & Telugu translations.
+* Docs captured the data pipeline clearly in `data_flow.md`.
+* Leadership emerged naturally — when the project lead was unwell, **Afeefa stepped in**, showing that *ownership belongs to the team, not an individual*.
+
+** The system became predictable, and the team showed **resilience and shared leadership**.
+
+---
+
+### **Day 4 — Tightening the Links**
+
+Integration took priority:
+
+* Ensured scraped content flowed seamlessly into the translation module.
+* Mock data tested frontend visuals.
+* Added error handling and timeout stability to scraping.
+* Daily syncs kept the rhythm steady.
+
+** What was once a set of “parts” was now becoming a **pipeline waiting to be switched on**.
+
+---
+
+### **Day 5 — Syncing the Systems**
+
+Finally, the puzzle clicked.
+
+* The Translate button triggered `scrape_and_clean(url)`.
+* Translation + TTS connected to UI with a Listen button.
+* Scraping stabilized across URLs.
+* Corpus v1 was created with real bilingual entries.
+* Docs now included diagrams and vision.
+
+By the night’s end, **Sprint 1 delivered an end-to-end working pipeline**.
+
+** This was the **first heartbeat of Swaraj**. Citizens could finally paste a link, translate it, and even listen to it.
+
+---
+
+# 🚀 **Sprint 2 — MVP Development & Deployment**
+
+If Sprint 1 was about **foundation**, Sprint 2 was about **functionality and readiness for real users**. The goal was no longer “can we build it?” but “can citizens actually use it?”.
+
+---
+
+### **Day 1 — Building the Framework**
+
+* Frontend UI polished with intuitive buttons & dropdowns.
+* Seed corpus folder structured into raw/cleaned datasets.
+* Docs expanded with contribution guidelines & architecture draft.
+
+**Meaning:** We now had a **user-focused foundation**, not just a developer-focused skeleton.
+
+---
+
+### **Day 2 — Web Scraping & Initial Connection**
+
+* Real `<p>` content from portals extracted, cleaned, and displayed in UI.
+* Noise filtered, errors gracefully handled.
+* Corpus began linking to real websites.
+* Docs captured scraper workflow with JSON outputs.
+
+**Meaning:** The loop closed — citizens could enter a URL and see results. **Swaraj began speaking in action, not theory.**
+
+---
+
+### **Day 3 — Translation & TTS Integration**
+
+* APIs integrated for Hindi, Telugu, Urdu translations.
+* Text-to-Speech enabled, giving voice to Swaraj.
+* Corpus enriched with more entries.
+* Docs captured the translation flow.
+
+ **Meaning:** This was a turning point — information was no longer text-only. It had **voice and reach**, opening doors to illiterate and visually impaired citizens.
+
+---
+
+### **Day 4 — Deployment & Database**
+
+* SQLite/Firebase integrated to auto-save translations.
+* Export scripts created for reuse in datasets.
+* UI polished with loading indicators.
+* Deployment guide drafted for local & cloud hosting.
+
+ **Meaning:** Swaraj gained **memory and stability**. It was no longer a one-time translator, but a system that could **learn and persist**.
+
+---
+
+### **Day 5 — Full System & Launch Prep**
+
+* End-to-end testing perfected.
+* Bugs with long texts and invalid URLs fixed.
+* README finalized with diagrams & story.
+* Hosted live on **Streamlit Cloud**.
+* Launch posts prepared for public release.
+
+** Swaraj became **real**. Not an experiment, not just a prototype — but an MVP ready to be used, tested, and scaled.
+
+---
+
+# 🌍 **Why Swaraj Matters**
+
+At its core, Swaraj is not only a tech project. It is:
+
+* A **bridge** between governments and citizens.
+* A **voice** for those excluded by literacy and language.
+* A **step toward digital democracy**, where governance speaks the people’s tongue.
+
+This is why Swaraj matters: because true empowerment begins with **understanding**.
+
+---
 
