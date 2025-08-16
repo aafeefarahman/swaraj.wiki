@@ -1,4 +1,4 @@
-                                                   **    Welcome to the Swaraj Wiki**
+                                                      Welcome to the Swaraj Wiki
                            **Bridging Bharat with Bharosa: Making Government Information Truly Accessible**
 
 ---
